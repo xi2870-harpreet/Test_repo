@@ -29,6 +29,8 @@ AWS has not yet raised the required quota and policy for these models in the san
 ## Related: throttling
 Bedrock request-rate limits can throttle many learners at once and may vary by attendee account. Lowering concurrency was suggested as a temporary workaround; no track setting changes it (ticket 4433, closed with no recurrence).
 
+A related cause of 429 errors (ticket 4352, closed 2026-10-20): the lab session was assigned an AWS account with a likely low Bedrock daily token quota while the track configuration was fine. Restarting the lab gave a working account. Another throttling case (ticket 4337) was a track AWS account missing a US region used by cross-region inference.
+
 ## Gemini / Vertex
 Supported Gemini model names are enabled by Support on request and the docs list is updated by hand (ticket 4390).
 
